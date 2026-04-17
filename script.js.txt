@@ -1,0 +1,15 @@
+const projetos = [
+  { nome: "Meu primeiro site", descricao: "Feito com HTML e CSS" },
+  { nome: "Calculadora", descricao: "Feita com JavaScript" }
+];
+
+const container = document.getElementById("lista-projetos");
+
+projetos.forEach(p => {
+  container.innerHTML += `
+    <div class="card">
+      <h3>${p.nome}</h3>
+      <p>${p.descricao}</p>
+    </div>
+  `;
+});
